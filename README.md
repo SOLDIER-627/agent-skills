@@ -50,7 +50,7 @@ grilling 追问 ──► requirements-design / to-spec 设计归档 ──► t
 ### 方式一：skills.sh 安装器（推荐，多 agent 通用）
 
 ```bash
-npx skills@latest add <你的GitHub用户名>/agent-skills
+npx skills@latest add SOLDIER-627/agent-skills
 ```
 
 交互选择要装的 skills 和目标 agent（支持 Claude Code、Cursor、Codex、opencode、Windsurf、pi、Amp、Goose、Devin 等）。更新：`npx skills@latest update`。
@@ -58,7 +58,7 @@ npx skills@latest add <你的GitHub用户名>/agent-skills
 只装单个 skill：
 
 ```bash
-npx skills@latest add <你的GitHub用户名>/agent-skills --copy --skill skills/engineering/tdd
+npx skills@latest add SOLDIER-627/agent-skills --copy --skill skills/engineering/tdd
 ```
 
 ### 方式二：手动复制
