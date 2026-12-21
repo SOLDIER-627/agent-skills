@@ -1,0 +1,11 @@
+# 临时目录（本地 ticket tracker 默认位置）
+.scratch/
+
+# 研究用临时克隆（已清理，不入库）
+.research/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
